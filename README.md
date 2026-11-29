@@ -6,7 +6,7 @@ Estimating heart rate from a PPG optical sensor signal (CSV) and a video of a fi
 - Joshua Perumpampallil (GitHub: Joshuapgeorge)
 - Harvey Martlew (Github: harveymartlew)
 - Alexia Mangana (GitHub: alexiamag)
-- Amber Park (GitHub: amberpkk
+- Amber Park (GitHub: amberpkk)
 
 ## How to run
 1. `pip install -r requirements.txt`
