@@ -11,3 +11,6 @@ __pycache__/
 
 # Mac system files
 .DS_Store
+
+# Local Python virtual environment (Abdel's Mac)
+.venv/
